@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "username": "admin01",
+      "password": "Admin@12345",
+      "role": "admin"
+    },
+    {
+      "username": "admin02",
+      "password": "SecureAdmin#9",
+      "role": "admin"
+    },
+    {
+      "username": "user01",
+      "password": "UserPass@111",
+      "role": "user"
+    },
+    {
+      "username": "user02",
+      "password": "MyUser#2026",
+      "role": "user"
+    },
+    {
+      "username": "user03",
+      "password": "SafeUser!789",
+      "role": "user"
+    }
+  ]
+}
